@@ -1,0 +1,65 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Neequaye Academy</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/script.js"></script>
+</head>
+<body>
+  <header class="site-header small">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/images/logo.svg" alt="Neequaye Academy logo" class="logo">
+        <div>
+          <h1>Neequaye Academy</h1>
+          <p class="motto">Active</p>
+        </div>
+      </a>
+      <nav class="nav">
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Contact Us</h2>
+    <p>Have questions? Send us a message or visit the school.</p>
+
+    <div class="contact-grid">
+      <form id="contact-form" class="contact-form">
+        <label>Name<input type="text" name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <button class="btn" type="submit">Send Message</button>
+        <p id="form-msg" class="form-msg" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="contact-info">
+        <h3>School Office</h3>
+        <p>123 School Lane, City, Ghana</p>
+        <p>Phone: +233 240 000 000</p>
+        <p>Email: info@neequayeacademy.edu.gh</p>
+        <div class="map-placeholder">[Map placeholder]</div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer small">
+    <div class="container footer-bottom">
+      <p>&copy; 2025 Neequaye Academy</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,1 @@
+Neequaye Academy website demo. Replace placeholder images in assets/images with real photos. Open index.html in a browser to view.
